@@ -434,7 +434,7 @@ document.getElementById('langSelect').addEventListener('change', function () {
     localStorage.setItem('btd_lang', lang);
     location.reload();
 });
-document.getElementById('supportBtn').addEventListener('click', () => window.open('https://t.me/Baton_C_H_I_K', '_blank'));
+document.getElementById('supportBtn').addEventListener('click', () => window.open('https://t.me/TexnoDDepZHka_BexoJlDepa_bot', '_blank'));
 
 // --- Локализация UI ---
 function translateUI() {
